@@ -69,5 +69,21 @@ JS Table of Conttent
     });
        
   }
+      /*
+  ------------------------  
+  02. AOS Animation
+  --------------------------
+  */
+  AOS.init({ 
+    offset: 50,
+    delay: 0,
+    duration: 800,
+    easing: 'ease-in-out',
+    debounceDelay: 20,
+    throttleDelay: 50,
+    once: true,
+    mirror: false,
+    anchorPlacement: 'top-bottom',
+  });
 
 }(jQuery));
