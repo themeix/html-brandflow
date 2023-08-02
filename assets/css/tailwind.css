@@ -1224,6 +1224,14 @@ video {
   padding-bottom: 5rem;
 }
 
+.pt-\[160px\] {
+  padding-top: 160px;
+}
+
+.pt-\[200px\] {
+  padding-top: 200px;
+}
+
 .text-center {
   text-align: center;
 }
@@ -1660,6 +1668,10 @@ video {
 
   .md\:p-10 {
     padding: 2.5rem;
+  }
+
+  .md\:pt-32 {
+    padding-top: 8rem;
   }
 
   .md\:text-5xl {
