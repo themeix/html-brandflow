@@ -136,5 +136,8 @@ line-height: 1.2;
   display: block;
 }
 
-
+.tag-link-box ul li:last-child a {
+    border-right: 0;
+    padding-right: 0;
+}
 
