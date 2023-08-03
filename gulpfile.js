@@ -24,6 +24,7 @@
     './node_modules/slick-carousel/slick/slick.min.js',
     './node_modules/aos/dist/aos.js',
     './node_modules/magnific-popup/dist/jquery.magnific-popup.min.js',  
+    './assets/js/isotope.pkgd.min.js', 
     './assets/js/app.js'   
     ];
  

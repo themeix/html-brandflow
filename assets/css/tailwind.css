@@ -729,6 +729,10 @@ video {
   margin-top: 60px;
 }
 
+.mt-\[156px\] {
+  margin-top: 156px;
+}
+
 .block {
   display: block;
 }
@@ -793,12 +797,12 @@ video {
   max-height: 230px;
 }
 
-.max-h-\[585px\] {
-  max-height: 585px;
-}
-
 .max-h-\[350px\] {
   max-height: 350px;
+}
+
+.max-h-\[585px\] {
+  max-height: 585px;
 }
 
 .w-10 {
@@ -870,8 +874,16 @@ video {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.grid-cols-12 {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
 .flex-col {
   flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
 }
 
 .items-end {
@@ -934,6 +946,11 @@ video {
   border-width: 1px;
 }
 
+.border-y {
+  border-top-width: 1px;
+  border-bottom-width: 1px;
+}
+
 .border-b {
   border-bottom-width: 1px;
 }
@@ -962,6 +979,11 @@ video {
 .border-goldenrod-800 {
   --tw-border-opacity: 1;
   border-color: rgb(234 186 63 / var(--tw-border-opacity));
+}
+
+.border-gray-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(68 68 68 / var(--tw-border-opacity));
 }
 
 .border-gray-600 {
@@ -1099,6 +1121,16 @@ video {
   padding-bottom: 2rem;
 }
 
+.py-7 {
+  padding-top: 1.75rem;
+  padding-bottom: 1.75rem;
+}
+
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
 .pb-16 {
   padding-bottom: 4rem;
 }
@@ -1179,6 +1211,10 @@ video {
   padding-top: 1rem;
 }
 
+.pt-\[156px\] {
+  padding-top: 156px;
+}
+
 .pt-\[180px\] {
   padding-top: 180px;
 }
@@ -1187,8 +1223,20 @@ video {
   padding-top: 400px;
 }
 
+.pr-5 {
+  padding-right: 1.25rem;
+}
+
+.text-left {
+  text-align: left;
+}
+
 .text-center {
   text-align: center;
+}
+
+.text-right {
+  text-align: right;
 }
 
 .font-body_font {
@@ -1408,6 +1456,10 @@ video {
   color: rgb(234 186 63 / var(--tw-text-opacity));
 }
 
+.hover\:underline:hover {
+  text-decoration-line: underline;
+}
+
 .hover\:before\:bottom-0:hover::before {
   content: var(--tw-content);
   bottom: 0px;
@@ -1489,6 +1541,14 @@ video {
     margin-top: 5rem;
   }
 
+  .sm\:mt-0 {
+    margin-top: 0px;
+  }
+
+  .sm\:flex {
+    display: flex;
+  }
+
   .sm\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1546,6 +1606,10 @@ video {
 
   .md\:justify-end {
     justify-content: flex-end;
+  }
+
+  .md\:gap-10 {
+    gap: 2.5rem;
   }
 
   .md\:p-10 {
