@@ -661,6 +661,10 @@ video {
   margin: auto;
 }
 
+.-mb-\[400px\] {
+  margin-bottom: -400px;
+}
+
 .-mt-\[488px\] {
   margin-top: -488px;
 }
@@ -697,6 +701,10 @@ video {
   margin-top: 5rem;
 }
 
+.mt-28 {
+  margin-top: 7rem;
+}
+
 .mt-32 {
   margin-top: 8rem;
 }
@@ -717,24 +725,8 @@ video {
   margin-top: 2rem;
 }
 
-.mt-\[300px\] {
-  margin-top: 300px;
-}
-
 .mt-\[60px\] {
   margin-top: 60px;
-}
-
-.-mb-\[400px\] {
-  margin-bottom: -400px;
-}
-
-.mt-\[200px\] {
-  margin-top: 200px;
-}
-
-.mt-28 {
-  margin-top: 7rem;
 }
 
 .block {
@@ -793,10 +785,6 @@ video {
   height: 100%;
 }
 
-.h-\[48px\] {
-  height: 48px;
-}
-
 .max-h-\[210px\] {
   max-height: 210px;
 }
@@ -807,6 +795,10 @@ video {
 
 .max-h-\[585px\] {
   max-height: 585px;
+}
+
+.max-h-\[350px\] {
+  max-height: 350px;
 }
 
 .w-10 {
@@ -841,16 +833,16 @@ video {
   width: 100%;
 }
 
-.w-\[400px\] {
-  width: 400px;
-}
-
-.w-\[500px\] {
-  width: 500px;
+.max-w-\[1320px\] {
+  max-width: 1320px;
 }
 
 .max-w-\[422px\] {
   max-width: 422px;
+}
+
+.max-w-\[500px\] {
+  max-width: 500px;
 }
 
 .max-w-\[600px\] {
@@ -859,10 +851,6 @@ video {
 
 .max-w-\[690px\] {
   max-width: 690px;
-}
-
-.max-w-\[500px\] {
-  max-width: 500px;
 }
 
 .rotate-\[90deg\] {
@@ -874,21 +862,12 @@ video {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
-.appearance-none {
-  -webkit-appearance: none;
-          appearance: none;
-}
-
 .grid-cols-1 {
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
 
 .grid-cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.grid-cols-4 {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .flex-col {
@@ -927,10 +906,6 @@ video {
   gap: 0.75rem;
 }
 
-.gap-4 {
-  gap: 1rem;
-}
-
 .gap-5 {
   gap: 1.25rem;
 }
@@ -947,20 +922,12 @@ video {
   gap: 6px;
 }
 
-.gap-20 {
-  gap: 5rem;
-}
-
 .overflow-hidden {
   overflow: hidden;
 }
 
 .rounded-full {
   border-radius: 9999px;
-}
-
-.rounded-\[32px\] {
-  border-radius: 32px;
 }
 
 .border {
@@ -1067,10 +1034,6 @@ video {
   padding: 2rem;
 }
 
-.p-\[60px\] {
-  padding: 60px;
-}
-
 .px-2 {
   padding-left: 0.5rem;
   padding-right: 0.5rem;
@@ -1106,9 +1069,19 @@ video {
   padding-bottom: 5rem;
 }
 
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
 .py-32 {
   padding-top: 8rem;
   padding-bottom: 8rem;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
 }
 
 .py-5 {
@@ -1126,22 +1099,16 @@ video {
   padding-bottom: 2rem;
 }
 
-.py-4 {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-}
-
-.py-3 {
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
-}
-
 .pb-16 {
   padding-bottom: 4rem;
 }
 
 .pb-2 {
   padding-bottom: 0.5rem;
+}
+
+.pb-20 {
+  padding-bottom: 5rem;
 }
 
 .pb-32 {
@@ -1200,6 +1167,10 @@ video {
   padding-top: 4rem;
 }
 
+.pt-20 {
+  padding-top: 5rem;
+}
+
 .pt-32 {
   padding-top: 8rem;
 }
@@ -1212,28 +1183,8 @@ video {
   padding-top: 180px;
 }
 
-.pb-\[400px\] {
-  padding-bottom: 400px;
-}
-
 .pt-\[400px\] {
   padding-top: 400px;
-}
-
-.pt-20 {
-  padding-top: 5rem;
-}
-
-.pb-20 {
-  padding-bottom: 5rem;
-}
-
-.pt-\[160px\] {
-  padding-top: 160px;
-}
-
-.pt-\[200px\] {
-  padding-top: 200px;
 }
 
 .text-center {
@@ -1260,6 +1211,10 @@ video {
   font-size: 40px;
 }
 
+.text-\[42px\] {
+  font-size: 42px;
+}
+
 .text-\[48px\] {
   font-size: 48px;
 }
@@ -1281,14 +1236,6 @@ video {
 .text-xl {
   font-size: 1.25rem;
   line-height: 1.75rem;
-}
-
-.text-\[76px\] {
-  font-size: 76px;
-}
-
-.text-\[42px\] {
-  font-size: 42px;
 }
 
 .font-\[300\] {
@@ -1345,19 +1292,6 @@ video {
 
 .opacity-0 {
   opacity: 0;
-}
-
-.outline-none {
-  outline: 2px solid transparent;
-  outline-offset: 2px;
-}
-
-.outline-0 {
-  outline-width: 0px;
-}
-
-.outline-goldenrod-800 {
-  outline-color: #EABA3F;
 }
 
 .duration-300 {
@@ -1499,32 +1433,8 @@ video {
   transition-duration: 300ms;
 }
 
-.focus\:border-spacing-0:focus {
-  --tw-border-spacing-x: 0px;
-  --tw-border-spacing-y: 0px;
-  border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
-}
-
-.focus\:border-goldenrod-800:focus {
-  --tw-border-opacity: 1;
-  border-color: rgb(234 186 63 / var(--tw-border-opacity));
-}
-
-.focus\:bg-goldenrod-800:focus {
-  --tw-bg-opacity: 1;
-  background-color: rgb(234 186 63 / var(--tw-bg-opacity));
-}
-
-.focus\:outline-0:focus {
-  outline-width: 0px;
-}
-
 .focus\:outline-goldenrod-800:focus {
   outline-color: #EABA3F;
-}
-
-.focus\:outline-orange-400:focus {
-  outline-color: #fb923c;
 }
 
 .group:hover .group-hover\:visible {
@@ -1610,26 +1520,6 @@ video {
     order: -9999;
   }
 
-  .md\:-mt-\[165px\] {
-    margin-top: -165px;
-  }
-
-  .md\:mt-\[300px\] {
-    margin-top: 300px;
-  }
-
-  .md\:-mb-\[400px\] {
-    margin-bottom: -400px;
-  }
-
-  .md\:mt-\[200px\] {
-    margin-top: 200px;
-  }
-
-  .md\:grid {
-    display: grid;
-  }
-
   .md\:h-\[860px\] {
     height: 860px;
   }
@@ -1654,24 +1544,16 @@ video {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .md\:grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
   .md\:justify-end {
     justify-content: flex-end;
   }
 
-  .md\:gap-8 {
-    gap: 2rem;
+  .md\:p-10 {
+    padding: 2.5rem;
   }
 
   .md\:p-\[60px\] {
     padding: 60px;
-  }
-
-  .md\:p-10 {
-    padding: 2.5rem;
   }
 
   .md\:pt-32 {
@@ -1711,14 +1593,6 @@ video {
 
   .lg\:top-\[14px\] {
     top: 14px;
-  }
-
-  .lg\:col-span-3 {
-    grid-column: span 3 / span 3;
-  }
-
-  .lg\:col-span-9 {
-    grid-column: span 9 / span 9;
   }
 
   .lg\:-mt-\[165px\] {
@@ -1781,16 +1655,16 @@ video {
     align-items: center;
   }
 
+  .lg\:gap-20 {
+    gap: 5rem;
+  }
+
   .lg\:gap-\[60px\] {
     gap: 60px;
   }
 
   .lg\:gap-\[70px\] {
     gap: 70px;
-  }
-
-  .lg\:gap-20 {
-    gap: 5rem;
   }
 
   .lg\:bg-transparent {
@@ -1810,12 +1684,12 @@ video {
     padding-bottom: 5rem;
   }
 
-  .lg\:pt-0 {
-    padding-top: 0px;
-  }
-
   .lg\:pb-32 {
     padding-bottom: 8rem;
+  }
+
+  .lg\:pt-0 {
+    padding-top: 0px;
   }
 
   .lg\:text-\[120px\] {
