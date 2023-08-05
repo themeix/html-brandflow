@@ -349,13 +349,12 @@ is the very first element in the post content */
   position: relative;
   font-size:24px;
   padding: 0em 2em;  
-  color: #273049;   
-  text-align: center;
+  color: white;   
+  text-align:left;
   font-weight: 400;
   margin-top: 40px!important;
-  background-color: #F8FBFF;
-  padding: 40px!important;
-  padding-top: 80px!important;
+ padding-left: 32px!important;
+  border-left: 2px solid white!important;
 }
 @media (max-width: 650px) {  
    

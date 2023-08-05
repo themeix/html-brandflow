@@ -121,11 +121,6 @@ line-height: 1.2;
 }
 
 
-
-
-
-
-
   @media (max-width: 1024px){
     .mobile-device-active{
     display: block;
@@ -139,5 +134,12 @@ line-height: 1.2;
 .tag-link-box ul li:last-child a {
     border-right: 0;
     padding-right: 0;
+}
+
+
+.item-box:last-child {
+    padding-right: 0;
+    border-right: 0;
+    margin-right: 0;
 }
 

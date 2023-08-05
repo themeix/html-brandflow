@@ -661,6 +661,11 @@ video {
   margin: auto;
 }
 
+.my-4 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
 .-mb-\[400px\] {
   margin-bottom: -400px;
 }
@@ -683,6 +688,10 @@ video {
 
 .mb-\[60px\] {
   margin-bottom: 60px;
+}
+
+.mr-3 {
+  margin-right: 0.75rem;
 }
 
 .mt-1 {
@@ -729,6 +738,14 @@ video {
   margin-top: 60px;
 }
 
+.ml-\[70px\] {
+  margin-left: 70px;
+}
+
+.ml-\[140px\] {
+  margin-left: 140px;
+}
+
 .block {
   display: block;
 }
@@ -745,6 +762,10 @@ video {
   display: flex;
 }
 
+.table {
+  display: table;
+}
+
 .\!grid {
   display: grid !important;
 }
@@ -755,6 +776,10 @@ video {
 
 .hidden {
   display: none;
+}
+
+.h-10 {
+  height: 2.5rem;
 }
 
 .h-\[310px\] {
@@ -783,6 +808,10 @@ video {
 
 .h-full {
   height: 100%;
+}
+
+.h-\[30px\] {
+  height: 30px;
 }
 
 .max-h-\[210px\] {
@@ -833,6 +862,10 @@ video {
   width: 100%;
 }
 
+.w-\[30px\] {
+  width: 30px;
+}
+
 .max-w-\[1320px\] {
   max-width: 1320px;
 }
@@ -853,6 +886,14 @@ video {
   max-width: 690px;
 }
 
+.max-w-\[872\] {
+  max-width: 872;
+}
+
+.max-w-\[872px\] {
+  max-width: 872px;
+}
+
 .rotate-\[90deg\] {
   --tw-rotate: 90deg;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
@@ -862,12 +903,25 @@ video {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.appearance-none {
+  -webkit-appearance: none;
+          appearance: none;
+}
+
 .grid-cols-1 {
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
 
 .grid-cols-12 {
   grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .flex-col {
@@ -906,8 +960,16 @@ video {
   gap: 2.75rem;
 }
 
+.gap-2 {
+  gap: 0.5rem;
+}
+
 .gap-3 {
   gap: 0.75rem;
+}
+
+.gap-4 {
+  gap: 1rem;
 }
 
 .gap-5 {
@@ -926,12 +988,24 @@ video {
   gap: 6px;
 }
 
+.gap-1 {
+  gap: 0.25rem;
+}
+
 .overflow-hidden {
   overflow: hidden;
 }
 
 .rounded-full {
   border-radius: 9999px;
+}
+
+.rounded-\[8px\] {
+  border-radius: 8px;
+}
+
+.rounded {
+  border-radius: 0;
 }
 
 .border {
@@ -983,6 +1057,11 @@ video {
   border-color: rgb(163 163 163 / var(--tw-border-opacity));
 }
 
+.border-gray-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(229 231 235 / var(--tw-border-opacity));
+}
+
 .bg-dark-600 {
   --tw-bg-opacity: 1;
   background-color: rgb(23 23 26 / var(--tw-bg-opacity));
@@ -1006,6 +1085,15 @@ video {
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+
+.bg-gray-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(229 231 235 / var(--tw-bg-opacity));
+}
+
+.bg-transparent {
+  background-color: transparent;
 }
 
 .bg-opacity-\[10\%\] {
@@ -1179,6 +1267,10 @@ video {
   padding-right: 2.5rem;
 }
 
+.pr-3 {
+  padding-right: 0.75rem;
+}
+
 .pr-5 {
   padding-right: 1.25rem;
 }
@@ -1278,6 +1370,10 @@ video {
   line-height: 1.75rem;
 }
 
+.text-\[30px\] {
+  font-size: 30px;
+}
+
 .font-\[300\] {
   font-weight: 300;
 }
@@ -1306,6 +1402,10 @@ video {
   line-height: 1.6;
 }
 
+.leading-tight {
+  line-height: 1.25;
+}
+
 .tracking-\[3px\] {
   letter-spacing: 3px;
 }
@@ -1330,6 +1430,11 @@ video {
   color: rgb(255 255 255 / var(--tw-text-opacity));
 }
 
+.text-gray-700 {
+  --tw-text-opacity: 1;
+  color: rgb(55 65 81 / var(--tw-text-opacity));
+}
+
 .opacity-0 {
   opacity: 0;
 }
@@ -1345,6 +1450,21 @@ video {
 .placeholder\:text-gray-600::placeholder {
   --tw-text-opacity: 1;
   color: rgb(163 163 163 / var(--tw-text-opacity));
+}
+
+.placeholder\:text-white::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity));
+}
+
+.placeholder\:text-gray-400::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(44 44 44 / var(--tw-text-opacity));
+}
+
+.placeholder\:text-gray-300::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(68 68 68 / var(--tw-text-opacity));
 }
 
 .before\:absolute::before {
@@ -1477,6 +1597,21 @@ video {
   transition-duration: 300ms;
 }
 
+.focus\:border-gray-500:focus {
+  --tw-border-opacity: 1;
+  border-color: rgb(107 114 128 / var(--tw-border-opacity));
+}
+
+.focus\:bg-white:focus {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
 .focus\:outline-goldenrod-800:focus {
   outline-color: #EABA3F;
 }
@@ -1545,12 +1680,24 @@ video {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .sm\:flex-row {
+    flex-direction: row;
+  }
+
   .sm\:justify-end {
     justify-content: flex-end;
   }
 
+  .sm\:gap-0 {
+    gap: 0px;
+  }
+
   .sm\:gap-6 {
     gap: 1.5rem;
+  }
+
+  .sm\:border-r {
+    border-right-width: 1px;
   }
 
   .sm\:pb-20 {
@@ -1570,6 +1717,14 @@ video {
 
   .md\:order-first {
     order: -9999;
+  }
+
+  .md\:ml-\[140px\] {
+    margin-left: 140px;
+  }
+
+  .md\:ml-\[70px\] {
+    margin-left: 70px;
   }
 
   .md\:h-\[860px\] {
@@ -1596,6 +1751,10 @@ video {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .md\:flex-row {
+    flex-direction: row;
+  }
+
   .md\:justify-end {
     justify-content: flex-end;
   }
@@ -1612,12 +1771,20 @@ video {
     padding-top: 8rem;
   }
 
+  .md\:pt-\[156px\] {
+    padding-top: 156px;
+  }
+
   .md\:text-5xl {
     font-size: 42px;
   }
 
   .md\:text-\[40px\] {
     font-size: 40px;
+  }
+
+  .md\:text-\[50px\] {
+    font-size: 50px;
   }
 
   .md\:text-\[56px\] {
@@ -1657,6 +1824,10 @@ video {
 
   .lg\:mb-\[60px\] {
     margin-bottom: 60px;
+  }
+
+  .lg\:mr-6 {
+    margin-right: 1.5rem;
   }
 
   .lg\:mt-\[200px\] {
@@ -1707,6 +1878,10 @@ video {
     align-items: center;
   }
 
+  .lg\:gap-0 {
+    gap: 0px;
+  }
+
   .lg\:gap-20 {
     gap: 5rem;
   }
@@ -1740,12 +1915,20 @@ video {
     padding-bottom: 8rem;
   }
 
+  .lg\:pr-6 {
+    padding-right: 1.5rem;
+  }
+
   .lg\:pt-0 {
     padding-top: 0px;
   }
 
   .lg\:text-\[120px\] {
     font-size: 120px;
+  }
+
+  .lg\:text-\[60px\] {
+    font-size: 60px;
   }
 
   .lg\:text-\[76px\] {
