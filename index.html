@@ -16,7 +16,7 @@
    </head>
    <body class="font-body_font leading-1.6 bg-dark-600 text-gray-600">
       <!--  ====================== Header Area Start =============================  -->
-      <header class="header-area lg:py-10 py-8">
+      <header class="header-area lg:py-0 py-8">
          <div class="shpae-images absolute top-0 left-0">
             <img src="assets/images/shpae-1.png" alt="shpae">
          </div>
@@ -29,13 +29,64 @@
                      </div>
                   </div>
                   <div class="col-span-8">
-                     <nav class="header-menu toggle-menu-class dropdown-menu mobile-hover hidden lg:flex">
-                        <ul class=" absolute lg:relative bg-dark-600 lg:bg-transparent w-full left-0 right-0 top-[57px] lg:top-0 p-8 lg:p-0 flex flex-col lg:flex-row lg:gap-[60px] gap-3 justify-center">
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Home</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Pages</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Portfolio</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Blog</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Contact</a></li>
+                     <nav class="header-menu toggle-menu-class  mobile-hover hidden lg:flex">
+                        <ul class="dropdown-menu absolute lg:relative bg-dark-600 lg:bg-transparent w-full left-0 right-0 top-[57px] lg:top-0 p-8 lg:p-0 flex flex-col lg:flex-row lg:gap-[60px] gap-3 justify-center">
+                           <li class="relative">
+                              <a class="lg:py-10 text-sm font-medium flex justify-between tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Home
+                              </a>
+                           </li>
+                           <li class="relative dropdown">
+                              <a class="lg:py-10  arrow flex items-center justify-between lg:justify-end text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
+                                 Pages
+                                 <span class="hidden lg:block  ml-2">
+                                    <svg width="14" height="11" viewBox="0 0 11 7"
+                                       fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M2.25 0.9L5.5 4.15L8.75 0.9L10.05 1.55L5.5 6.1L0.95 1.55L2.25 0.9Z"
+                                          fill="#A3A3A3" />
+                                    </svg>
+                                 </span>
+                                 <span class="leading-6 text-2xl text-center     block lg:hidden toggle">+</span>
+                              </a>
+                              <ul
+                                 class=" hidden   lg:block lg:bg-dark-600  lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="about.html">About Us </a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="authors.html">Authors</a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="tags.html">Tags</a></li>
+                              </ul>
+                           </li>
+                           <li class="relative dropdown">
+                              <a class="lg:py-10  arrow flex items-center justify-between lg:justify-end text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
+                                 Portfolio
+                                 <span class="hidden lg:block  ml-2">
+                                    <svg width="14" height="11" viewBox="0 0 11 7"
+                                       fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M2.25 0.9L5.5 4.15L8.75 0.9L10.05 1.55L5.5 6.1L0.95 1.55L2.25 0.9Z"
+                                          fill="#A3A3A3" />
+                                    </svg>
+                                 </span>
+                                 <span class="leading-6 text-2xl text-center     block lg:hidden toggle">+</span>
+                              </a>
+                              <ul
+                                 class="hidden  lg:block lg:bg-dark-600  lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="portfolio_v1.html"> Portfolio v1 </a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="portfolio_v2.html">Portfolio v2</a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="portfolio_v3.html">Portfolio v3</a></li>
+                              </ul>
+                           </li>
+                           <li class="relative"><a class="lg:py-10   block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="blog.html">Blog</a></li>
+                           <li><a class="lg:py-10  block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="contact.html">Contact</a></li>
                         </ul>
                      </nav>
                   </div>
@@ -63,7 +114,6 @@
                                  </svg>
                               </a>
                            </li>
-                          
                            <li>
                               <a class="group" href="">
                                  <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" class="r-k200y r-18jsvk2 r-4qtqp9 r-yyyyoo r-5sfk15 r-dnmrzs r-kzbkwu r-bnwqim r-1plcrui r-lrvibr">
@@ -164,7 +214,7 @@
       </section>
       <!--  ====================== Hero  Area End =============================  -->
       <!--  ====================== About  Area Start =============================  -->
-      <section class="about-area pt-32 pb-[250px]">
+      <section class="about-area md:pt-32 pt-20 lg:pb-[250px] pb-20">
          <div class="container relative">
             <div class="section-title">
                <div class="grid md:grid-cols-2 gap-10">
@@ -172,7 +222,7 @@
                      <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>  About Us</p>
                      <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6" data-aos="fade-up" data-aos-duration="1200">Who we are</h2>
                      <div class="button-lg inline-block mt-[60px]" data-aos="fade-up" data-aos-duration="1500">
-                        <a class="flex group relative items-center gap-11 hover:gap-4 group hover:px-8 duration-500 px-2 py-6 rounded-full border-gray-600 border" href="#">
+                        <a class="flex group relative items-center gap-11 hover:gap-4 group hover:px-8 duration-500 px-2 py-6 rounded-full border-gray-600 border" href="portfolio_v1.html">
                            <span>
                               <svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path fill-rule="evenodd" clip-rule="evenodd" d="M16.3103 0.3125L15.2947 1.32811L21.2505 7.28539H0V8.72191H21.2505L15.2947 14.6777L16.3103 15.6933L24 8.00364L16.3103 0.3125Z" fill="#EABA3F"/>
@@ -192,9 +242,9 @@
       </section>
       <!--  ====================== About  Area End =============================  -->
       <!--  ====================== Service Area Start =============================  -->
-      <section class="service-area py-20 lg:pt-0 pb-32 bg-dark-800">
+      <section class="service-area py-20 lg:pt-0 md:pb-32 pb-20 bg-dark-800">
          <div class="container">
-            <div class="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1  gap-6">
+            <div class="grid lg:grid-cols-4  sm:grid-cols-2 grid-cols-1  gap-6">
                <div class="service-item group lg:-mt-[165px] bg-gray-400 p-10 relative" data-aos="fade-up" data-aos-duration="1000">
                   <div class="service-shpae absolute top-0 right-0">
                      <img src="assets/images/services-shape.png" alt="images">
@@ -292,7 +342,7 @@
       </section>
       <!--  ====================== Service Area End =============================  -->
       <!--  ====================== Work Area Start =============================  -->
-      <section class="work-area pt-32">
+      <section class="work-area md:pt-32 pt-20">
          <div class="container">
             <div class="section-title max-w-[690px] m-auto border-b pb-[60px] mb-[60px]">
                <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>Why Us</p>
@@ -349,7 +399,7 @@
       </section>
       <!--  ====================== Work Area End =============================  -->
       <!--  ====================== Our Team Area Start =============================  -->
-      <section class="team-area pt-32">
+      <section class="team-area md:pt-32 pt-20">
          <div class="container">
             <div class="section-title max-w-[690px]  border-b pb-[60px] mb-[60px]">
                <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>Our team</p>

@@ -16,7 +16,7 @@
    </head>
    <body class="font-body_font leading-1.6 bg-dark-600 text-gray-600">
       <!--  ====================== Header Area Start =============================  -->
-      <header class="header-area lg:py-10 py-8">
+      <header class="header-area lg:py-0 py-8">
          <div class="shpae-images absolute top-0 left-0">
             <img src="assets/images/shpae-1.png" alt="shpae">
          </div>
@@ -29,13 +29,64 @@
                      </div>
                   </div>
                   <div class="col-span-8">
-                     <nav class="header-menu toggle-menu-class dropdown-menu mobile-hover hidden lg:flex">
-                        <ul class=" absolute lg:relative bg-dark-600 lg:bg-transparent w-full left-0 right-0 top-[57px] lg:top-0 p-8 lg:p-0 flex flex-col lg:flex-row lg:gap-[60px] gap-3 justify-center">
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Home</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Pages</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Portfolio</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Blog</a></li>
-                           <li><a class="text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Contact</a></li>
+                     <nav class="header-menu toggle-menu-class  mobile-hover hidden lg:flex">
+                        <ul class="dropdown-menu absolute lg:relative bg-dark-600 lg:bg-transparent w-full left-0 right-0 top-[57px] lg:top-0 p-8 lg:p-0 flex flex-col lg:flex-row lg:gap-[60px] gap-3 justify-center">
+                           <li class="relative">
+                              <a class="lg:py-10 text-sm font-medium flex justify-between tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Home
+                              </a>
+                           </li>
+                           <li class="relative dropdown">
+                              <a class="lg:py-10  arrow flex items-center justify-between lg:justify-end text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
+                                 Pages
+                                 <span class="hidden lg:block  ml-2">
+                                    <svg width="14" height="11" viewBox="0 0 11 7"
+                                       fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M2.25 0.9L5.5 4.15L8.75 0.9L10.05 1.55L5.5 6.1L0.95 1.55L2.25 0.9Z"
+                                          fill="#A3A3A3" />
+                                    </svg>
+                                 </span>
+                                 <span class="leading-6 text-2xl text-center     block lg:hidden toggle">+</span>
+                              </a>
+                              <ul
+                                 class=" hidden   lg:block lg:bg-dark-600  lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="about.html">About Us </a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="authors.html">Authors</a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="tags.html">Tags</a></li>
+                              </ul>
+                           </li>
+                           <li class="relative dropdown">
+                              <a class="lg:py-10  arrow flex items-center justify-between lg:justify-end text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
+                                 Portfolio
+                                 <span class="hidden lg:block  ml-2">
+                                    <svg width="14" height="11" viewBox="0 0 11 7"
+                                       fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M2.25 0.9L5.5 4.15L8.75 0.9L10.05 1.55L5.5 6.1L0.95 1.55L2.25 0.9Z"
+                                          fill="#A3A3A3" />
+                                    </svg>
+                                 </span>
+                                 <span class="leading-6 text-2xl text-center     block lg:hidden toggle">+</span>
+                              </a>
+                              <ul
+                                 class="hidden  lg:block lg:bg-dark-600  lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="portfolio_v1.html"> Portfolio v1 </a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="portfolio_v2.html">Portfolio v2</a></li>
+                                 <li class="pt-4"><a
+                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    href="portfolio_v3.html">Portfolio v3</a></li>
+                              </ul>
+                           </li>
+                           <li class="relative"><a class="lg:py-10   block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="blog.html">Blog</a></li>
+                           <li><a class="lg:py-10  block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="contact.html">Contact</a></li>
                         </ul>
                      </nav>
                   </div>
@@ -86,7 +137,7 @@
          <div class="container">
             <div class="page-info max-w-[600px] m-auto text-center" >
                <h2 class="lg:text-[76px] md:text-[56px] text-[48px] text-white  font-light before:border-b before:border-goldenrod-800 before:border-[4px] before:w-[80px] before:absolute relative before:bottom-0 before:left-0 before:right-0 before:ml-auto before:mr-auto pb-6 mb-6" data-aos="fade-up" data-aos-duration="800"> Our portfolio </h2>
-               <p class="text-lg" data-aos="fade-up" data-aos-duration="1200"> Tone time decisions, the see or be the he peacefully then the before a devious it the mail of best quietly but clock much be afforded conduct, invitation the puzzles have the about walls arm after the and the been applications to on are profitable. </p>
+               <p class="text-lg" data-aos="fade-up" data-aos-duration="1200"> Sleep as began outfits government who eyes just to manipulate that was which and on the my manipulate been the and could and part goals the owner succeeding, goddesses, escape, it sofa anyone like to and he another. </p>
             </div>
          </div>
       </section>
@@ -94,13 +145,16 @@
             <!--  ====================== Showcase Area Start =============================  -->
             <div class="showcase-area md:pt-32 pt-20">
                 <div class="container">
-                 <div class="max-w-[1320px] m-auto">
-                   <div class="all-showcase-box grid md:grid-cols-2 grid-cols-1  gap-10">
-                      <div class="main-showcase-item relative" data-aos="fade-up" data-aos-duration="800">
+                   <div class="all-showcase-box md:columns-2   lg:gap-[60px]">
+                      <div class="main-showcase-item  relative lg:mb-[60px] mb-10 " data-aos="fade-up" data-aos-duration="800">
+                         <div class="section-title max-w-[690px]  pb-[60px]">
+                            <p class="text-lg font-bold text-white"><span class="text-goldenrod-800"> // </span>Showcase</p>
+                            <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6 uppercase">our works</h2>
+                         </div>
                          <div class="showcase-item relative group">
                             <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
                             </div>
-                            <img class="w-full max-h-[350px]  object-cover" src="assets/images/portfolio-v-1.webp" alt="images">
+                            <img class="w-full lg:h-[720px]  object-cover" src="assets/images/showcase-1.webp" alt="images">
                             <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
                                <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
                                   <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
@@ -109,76 +163,46 @@
                             </div>
                          </div>
                       </div>
-
-                      <div class="main-showcase-item relative" data-aos="fade-up" data-aos-duration="1000">
-                        <div class="showcase-item relative group">
-                           <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
-                           </div>
-                           <img class="w-full max-h-[350px]  object-cover" src="assets/images/portfolio-v-2.webp" alt="images">
-                           <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
-                              <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
-                                 <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
-                                 <p class="mt-2">Brand, Design</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-
-                     <div class="main-showcase-item relative" data-aos="fade-up" data-aos-duration="1200">
-                        <div class="showcase-item relative group">
-                           <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
-                           </div>
-                           <img class="w-full max-h-[350px]  object-cover" src="assets/images/portfolio-v-3.webp" alt="images">
-                           <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
-                              <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
-                                 <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
-                                 <p class="mt-2">Brand, Design</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="main-showcase-item relative" data-aos="fade-up" data-aos-duration="1400">
-                        <div class="showcase-item relative group">
-                           <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
-                           </div>
-                           <img class="w-full max-h-[350px]  object-cover" src="assets/images/portfolio-v-4.webp" alt="images">
-                           <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
-                              <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
-                                 <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
-                                 <p class="mt-2">Brand, Design</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="main-showcase-item relative" data-aos="fade-up" data-aos-duration="1600">
-                        <div class="showcase-item relative group">
-                           <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
-                           </div>
-                           <img class="w-full max-h-[350px]  object-cover" src="assets/images/portfolio-v-5.webp" alt="images">
-                           <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
-                              <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
-                                 <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
-                                 <p class="mt-2">Brand, Design</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="main-showcase-item relative" data-aos="fade-up" data-aos-duration="1800">
-                        <div class="showcase-item relative group">
-                           <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
-                           </div>
-                           <img class="w-full max-h-[350px]  object-cover" src="assets/images/portfolio-v-6.webp" alt="images">
-                           <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
-                              <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
-                                 <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
-                                 <p class="mt-2">Brand, Design</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                      
+                      <div class="main-showcase-item relative lg:mb-[60px] mb-10" data-aos="fade-up" data-aos-duration="1200">
+                         <div class="showcase-item relative group">
+                            <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
+                            </div>
+                            <img class="w-full lg:h-[720px]  object-cover" src="assets/images/showcase-2.webp" alt="images">
+                            <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
+                               <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
+                                  <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
+                                  <p class="mt-2">Brand, Design</p>
+                               </div>
+                            </div>
+                         </div>
+                      </div>
+                      <div class="main-showcase-item relative lg:mb-[60px] mb-10" data-aos="fade-up" data-aos-duration="1600">
+                         <div class="showcase-item relative group">
+                            <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
+                            </div>
+                            <img class="w-full lg:h-[720px]  object-cover" src="assets/images/showcase-3.webp" alt="images">
+                            <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
+                               <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
+                                  <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
+                                  <p class="mt-2">Brand, Design</p>
+                               </div>
+                            </div>
+                         </div>
+                      </div>
+                      <div class="main-showcase-item relative " data-aos="fade-up" data-aos-duration="2000">
+                         <div class="showcase-item relative group">
+                            <div class="overlay-images opacity-0 group-hover:opacity-1 bg-goldenrod-800 bg-opacity-[40%] absolute top-0  h-full group-hover:w-full duration-500 w-10 left-0 group-hover:right-0">
+                            </div>
+                            <img class="w-full lg:h-[720px]  object-cover" src="assets/images/showcase-4.webp" alt="images">
+                            <div class="hover-card  absolute left-[100px] group-hover:left-0 opacity-0 group-hover:opacity-1 right-0 duration-500 top-0 flex flex-col justify-center h-full">
+                               <div class="bg-card bg-dark-600 p-6 max-w-[422px] m-auto">
+                                  <h2 class="text-2xl uppercase text-white hover:text-goldenrod-800 duration-500"><a href="portfolio_details_v1.html">Products Promotion </a></h2>
+                                  <p class="mt-2">Brand, Design</p>
+                               </div>
+                            </div>
+                         </div>
+                      </div>
                    </div>
-                  </div>
                    <div class="button-lg  mt-32 text-center" data-aos="fade-up" data-aos-duration="2400">
                       <div class="inline-block">
                          <a class="flex group relative items-center gap-11 hover:gap-4 group hover:px-8 duration-500 px-2 py-6 rounded-full border-gray-600 border" href="#">
@@ -187,7 +211,7 @@
                                   <path fill-rule="evenodd" clip-rule="evenodd" d="M16.3103 0.3125L15.2947 1.32811L21.2505 7.28539H0V8.72191H21.2505L15.2947 14.6777L16.3103 15.6933L24 8.00364L16.3103 0.3125Z" fill="#EABA3F"></path>
                                </svg>
                             </span>
-                            <span class="relative group-hover:left-0 left-[60px] text-white z-20 group-hover:text-goldenrod-800 duration-500"> Load More </span>
+                            <span class="relative group-hover:left-0 left-[60px] text-white z-20 group-hover:text-goldenrod-800 duration-500">Explore all Projects</span>
                          </a>
                       </div>
                    </div>
