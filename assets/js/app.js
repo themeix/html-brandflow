@@ -2,12 +2,9 @@
 =====================
 JS Table of Conttent 
 =====================
-01.  Dark + Light Mode
-02. AOS Animation
-03. Mobile Menu 
-04. Load More
-05. Current Date
-06. Pricing
+01. Mobile Menu 
+02. Hero Slider 
+03. AOS Animation
 
 */
 
@@ -16,7 +13,7 @@ JS Table of Conttent
 
  /*
   ------------------------  
-  03. Mobile Menu 
+  01. Mobile Menu 
   --------------------------
   */
   $(".mobile-toggle").on("click", function () {
@@ -31,6 +28,12 @@ JS Table of Conttent
     }
     $(this).parent().siblings(".submenu").slideToggle();
   });
+
+   /*
+  ------------------------  
+  02. Hero Slider 
+  --------------------------
+  */
 
   if ($('.hero-area').length > 0) {
     $('.hero-slider').slick({
@@ -71,7 +74,7 @@ JS Table of Conttent
   }
       /*
   ------------------------  
-  02. AOS Animation
+  03. AOS Animation
   --------------------------
   */
   AOS.init({ 
@@ -85,33 +88,5 @@ JS Table of Conttent
     mirror: false,
     anchorPlacement: 'top-bottom',
   });
-
-
- /*--------------------
-    * Isotope
-    ----------------------*/
-    ALX.MasoNry = function () {
-      var portfolioWork = $('.portfolio-content');
-        $(portfolioWork).isotope({
-            resizable: false,
-            itemSelector: '.portfolio-item',
-            layoutMode: 'masonry',
-            filter: '*'
-          });
-          //Filtering items on portfolio.html
-          var portfolioFilter = $('.filter li');
-          // filter items on button click
-          $(portfolioFilter).on( 'click', function() {
-            var filterValue = $(this).attr('data-filter');
-            portfolioWork.isotope({ filter: filterValue });
-          });
-          //Add/remove class on filter list
-          $(portfolioFilter).on( 'click', function() {
-            $(this).addClass('active').siblings().removeClass('active');
-          });
-    }
-
-
-
 
 }(jQuery));
