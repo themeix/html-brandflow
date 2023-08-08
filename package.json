@@ -29,7 +29,6 @@
         "aos": "^2.3.4",
         "jquery": "^3.7.0",
         "jquery.easing": "^1.4.1",
-        "magnific-popup": "^1.1.0",
         "slick-carousel": "^1.8.1",
         "tailwindcss": "^3.2.4"
     },

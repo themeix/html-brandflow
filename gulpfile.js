@@ -22,9 +22,7 @@
     './node_modules/jquery/dist/jquery.min.js',
     './node_modules/jquery.easing/jquery.easing.min.js',
     './node_modules/slick-carousel/slick/slick.min.js',
-    './node_modules/aos/dist/aos.js',
-    './node_modules/magnific-popup/dist/jquery.magnific-popup.min.js',  
-    './assets/js/isotope.pkgd.min.js', 
+    './node_modules/aos/dist/aos.js', 
     './assets/js/app.js'   
     ];
  
@@ -43,8 +41,7 @@
         './dist/production/assets/js/jquery.min.js',
         './dist/production/assets/js/jquery.easing.min.js',
         './dist/production/assets/js/slick.min.js',
-        './dist/production/assets/js/aos.js',
-        './dist/production/assets/js/jquery.magnific-popup.min.js',  
+        './dist/production/assets/js/aos.js', 
         './dist/production/assets/js/app.js'  
     ];
 

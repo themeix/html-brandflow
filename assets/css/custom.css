@@ -2,6 +2,7 @@
 =====================
 CSS Table of Conttent 
 =====================
+01. All Variable
 
 /*
 ------------------------
@@ -27,12 +28,9 @@ font-family:var(--heading_font);
 line-height: 1.2;
 }
 
-
-
-
 /*
 ------------------------  
- 01.  Menu Css
+ 02.  Menu Css
 --------------------------
 */
 .mobile-toggle {

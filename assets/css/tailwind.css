@@ -613,16 +613,16 @@ video {
   top: 0px;
 }
 
+.top-20 {
+  top: 5rem;
+}
+
 .top-\[57px\] {
   top: 57px;
 }
 
 .top-full {
   top: 100%;
-}
-
-.top-20 {
-  top: 5rem;
 }
 
 .z-10 {
@@ -634,10 +634,6 @@ video {
 }
 
 .z-999 {
-  z-index: 999;
-}
-
-.z-\[999\] {
   z-index: 999;
 }
 
