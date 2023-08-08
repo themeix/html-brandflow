@@ -565,6 +565,10 @@ video {
   visibility: hidden;
 }
 
+.fixed {
+  position: fixed;
+}
+
 .absolute {
   position: absolute;
 }
@@ -635,6 +639,10 @@ video {
 
 .z-999 {
   z-index: 999;
+}
+
+.z-\[9999\] {
+  z-index: 9999;
 }
 
 .order-last {
@@ -856,6 +864,10 @@ video {
 
 .h-full {
   height: 100%;
+}
+
+.h-screen {
+  height: 100vh;
 }
 
 .max-h-\[230px\] {
@@ -1442,6 +1454,10 @@ video {
 .text-xl {
   font-size: 1.25rem;
   line-height: 1.75rem;
+}
+
+.text-\[88px\] {
+  font-size: 88px;
 }
 
 .font-\[300\] {

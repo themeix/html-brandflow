@@ -11,6 +11,18 @@ JS Table of Conttent
 (function ($) {
   "use strict";
 
+
+  /*
+------------------------  
+01. Preloader
+--------------------------
+*/
+$(window).on('load', function () {
+  var preLoder = $(".preloader");
+  preLoder.fadeOut(10);
+});
+
+
  /*
   ------------------------  
   01. Mobile Menu 
