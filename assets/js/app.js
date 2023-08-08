@@ -84,6 +84,46 @@ $(window).on('load', function () {
     });
        
   }
+
+
+  if ($('.testimonial-area').length > 0) {
+    $('.testimonial-main-slider').slick({
+      autoplay:false,
+      autoplaySpeed: 2000,
+      infinite: true,
+      speed: 500,
+      cssEase: 'linear',
+      slidesToShow: 2,
+      arrows:false,
+      dots: true,
+      prevArrow: $('.slider-next'),
+      nextArrow: $('.slider-prev'),
+      draggable: true,
+      focusOnSelect:false,
+      responsive: [{
+          breakpoint: 1280, 
+          settings: {
+            slidesToShow: 2
+          }
+        },
+        {
+          breakpoint: 1024,
+          settings: {
+            slidesToShow: 2
+          }
+        },
+        {
+          breakpoint: 640,
+          settings: {
+            slidesToShow: 1
+          }
+        }
+      ]
+    });
+       
+  }
+
+
       /*
   ------------------------  
   03. AOS Animation

@@ -206,3 +206,36 @@ line-height: 1.2;
     }
   }
 
+
+.testimonial-main-slider .slick-slider {
+    margin:0 -15px;
+}
+.testimonial-main-slider .slick-slide {
+    margin-right:15px;
+    margin-left:15px;
+}
+
+
+.testimonial-main-slider .slick-dots {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding-top:50px;
+  list-style-type: none;
+}
+.testimonial-main-slider .slick-dots li {
+  margin: 0 0.25rem;
+}
+.testimonial-main-slider .slick-dots button {
+  display: block;
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: none;
+  border-radius: 100%;
+  background-color: #a3a3a3;
+  text-indent: -9999px;
+}
+.testimonial-main-slider .slick-dots li.slick-active button {
+  background-color: #eaba3f;
+}
