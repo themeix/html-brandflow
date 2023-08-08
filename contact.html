@@ -17,9 +17,7 @@
    <body class="font-body_font leading-1.6 bg-dark-600 text-gray-600">
       <!--  ====================== Header Area Start =============================  -->
       <header class="header-area lg:py-0 py-8">
-         <div class="shpae-images absolute top-0 left-0">
-            <img src="assets/images/shpae-1.png" alt="shpae">
-         </div>
+         <img class="shpae-images absolute h-full top-0 left-0 w-full" src="assets/images/shpae-1.png" alt="shpae">
          <div class="container relative z-999">
             <div class="header-nav">
                <div class="lg:grid lg:grid-cols-12 flex lg:items-center relative">
@@ -85,7 +83,47 @@
                            </li>
                            <li class="relative"><a class="lg:py-10   block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="blog.html">Blog</a></li>
                            <li><a class="lg:py-10  block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="contact.html">Contact</a></li>
+
+                           <li class="header-social-link mt-4 lg:hidden">
+                              <ul class="flex gap-6 mt-4">
+                                 <li>
+                                    <a class="facebook group" href="https://www.facebook.com/themeix/">
+                                       <svg width="24" height="24" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path class="group-hover:fill-goldenrod-800 duration-500" d="M9.46248 0.753752L6.98298 0.750751C4.57847 0.750751 3.02523 2.34375 3.02523 4.812V6.68325H0.537476V10.0695H3.02523L3.02223 17.2508H6.50298L6.50597 10.0695H9.36047L9.35823 6.684H6.50597V5.09625C6.50597 4.33275 6.68673 3.9465 7.68048 3.9465L9.45498 3.94575L9.46248 0.753752Z" fill="#A3A3A3"/>
+                                       </svg>
+                                    </a>
+                                 </li>
+                                 <li>
+                                   <a class="twitter group" href="https://twitter.com/">
+                                      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" class="r-k200y r-18jsvk2 r-4qtqp9 r-yyyyoo r-5sfk15 r-dnmrzs r-kzbkwu r-bnwqim r-1plcrui r-lrvibr">
+                                         <g>
+                                            <path class="group-hover:fill-goldenrod-800 duration-500" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"  fill="#A3A3A3"></path>
+                                         </g>
+                                      </svg>
+                                   </a>
+                                </li>
+                                 <li>
+                                    <a class="linkedin group" href="https://linkedin.com/">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <g clip-path="url(#clip0_172_327)">
+                                             <path class="group-hover:fill-goldenrod-800 duration-500" d="M3.00001 21.6H6.60001V8.28H3.00001V21.6ZM4.80001 2.4C3.60001 2.4 2.64001 3.36 2.64001 4.56C2.64001 5.76 3.60001 6.72 4.80001 6.72C6.00001 6.72 6.96001 5.76 6.96001 4.56C6.96001 3.36 6.00001 2.4 4.80001 2.4ZM12.72 10.32V8.28H9.12001V21.6H12.72V14.76C12.72 10.92 17.64 10.68 17.64 14.76V21.6H21.24V13.44C21.24 6.96 14.4 7.2 12.72 10.32Z" fill="#A3A3A3"/>
+                                          </g>
+                                          <defs>
+                                             <clipPath id="clip0_172_327">
+                                                <rect width="24" height="24" fill="white"/>
+                                             </clipPath>
+                                          </defs>
+                                       </svg>
+                                    </a>
+                                 </li>
+                                 
+                              </ul>
+                           </li>
+
                         </ul>
+
+                       
+                        
                      </nav>
                   </div>
                   <div class="col-span-2  ">
@@ -148,7 +186,7 @@
                <div class="grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-2 grid-cols-1 gap-10">
                   <div class="item-box lg:-mt-[165px]">
                      <div class="left-box">
-                        <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span> Contact us </p>
+                        <p class="text-lg font-light text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span> Contact us </p>
                         <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6" data-aos="fade-up" data-aos-duration="1200"> Get in touch </h2>
                      </div>
                   </div>
@@ -168,7 +206,7 @@
                               </defs>
                            </svg>
                         </div>
-                        <h3 class="title-text text-xl font-bold pb-2  text-white"> Office Location </h3>
+                        <h3 class="title-text text-xl font-light pb-2  text-white"> Office Location </h3>
                         <p class="body-text">4140 Parker Rd. Allentown, New Mexico 31134</p>
                         <div class="service-link inline-block mt-7">
                            <a class="flex gap-5 items-center hover:text-goldenrod-800 duration-500 text-white" href="portfolio_details_v1.html">
@@ -190,7 +228,7 @@
                               <path d="M30 30C31.4918 30 32.9226 29.4074 33.9775 28.3525C35.0324 27.2976 35.625 25.8668 35.625 24.375C35.625 22.8832 35.0324 21.4524 33.9775 20.3975C32.9226 19.3426 31.4918 18.75 30 18.75C28.5082 18.75 27.0774 19.3426 26.0225 20.3975C24.9676 21.4524 24.375 22.8832 24.375 24.375C24.375 25.8668 24.9676 27.2976 26.0225 28.3525C27.0774 29.4074 28.5082 30 30 30ZM30 33.75C27.5136 33.75 25.129 32.7623 23.3709 31.0041C21.6127 29.246 20.625 26.8614 20.625 24.375C20.625 21.8886 21.6127 19.504 23.3709 17.7459C25.129 15.9877 27.5136 15 30 15C32.4864 15 34.871 15.9877 36.6291 17.7459C38.3873 19.504 39.375 21.8886 39.375 24.375C39.375 26.8614 38.3873 29.246 36.6291 31.0041C34.871 32.7623 32.4864 33.75 30 33.75Z" fill="#A3A3A3"/>
                            </svg>
                         </div>
-                        <h3 class="title-text text-xl font-bold pb-2  text-white"> Working Hours </h3>
+                        <h3 class="title-text text-xl font-light pb-2  text-white"> Working Hours </h3>
                         <p class="body-text">Sun to Fri: 10am to 06pm Sat: 10am to 02pm</p>
                         <div class="service-link inline-block mt-7">
                            <a class="flex gap-5 items-center hover:text-goldenrod-800 duration-500 text-white" href="portfolio_details_v1.html">
@@ -220,7 +258,7 @@
                               </defs>
                            </svg>
                         </div>
-                        <h3 class="title-text text-xl font-bold pb-2  text-white"> Communication </h3>
+                        <h3 class="title-text text-xl font-light pb-2  text-white"> Communication </h3>
                         <p class="body-text">+123 456 7891
                         </p>
                         <p> themeix@gmail.com</p>
@@ -246,12 +284,12 @@
                         <input type="email" class="bg-gray-400   focus:outline-goldenrod-800 text-white placeholder:text-gray-600 px-4 py-3 w-full"  placeholder="Your email">
                         <textarea  class="bg-gray-400 focus:outline-goldenrod-800  text-white placeholder:text-gray-600 px-4 py-3 w-full" name="message" id="message" cols="30" rows="6" placeholder="Message"></textarea>
                         <div class="inline-block">
-                           <button class="inline-block hover:before:w-full hover:before:h-full  hover:before:rounded-[0px] hover:before:duration-300 duration-300 overflow-hidden relative bg-goldenrod-800 py-4 px-[54px] text-lg font-bold text-dark-600 before:absolute hover:before:bottom-0 before:-bottom-3 before:ml-auto before:mr-auto before:left-0 before:right-0 before:w-8 before:h-8  before:bg-white before:rounded-full "> <span class="relative"> Contact us </span> </button>
+                           <button class="inline-block hover:before:w-full hover:before:h-full  hover:before:rounded-[0px] hover:before:duration-300 duration-300 overflow-hidden relative bg-goldenrod-800 py-4 px-[54px] text-lg font-light text-dark-600 before:absolute hover:before:bottom-0 before:-bottom-3 before:ml-auto before:mr-auto before:left-0 before:right-0 before:w-8 before:h-8  before:bg-white before:rounded-full "> <span class="relative"> Contact us </span> </button>
                         </div>
                      </form>
                   </div>
                   <div class="contact-text-right">
-                     <p class="text-lg font-bold text-white">Have any query?</p>
+                     <p class="text-lg font-light text-white">Have any query?</p>
                      <h2 class="lg:text-[76px] md:text-[56px] text-[42px] font-light mt-2 text-goldenrod-800">Contact us</h2>
                      <p class="mt-6 max-w-[500px] ">There I necessary her monstrous came thin evaluation no problem frequency, quite organization man to surprise longer various values.</p>
                   </div>
@@ -304,14 +342,14 @@
                <div class="col-span-3 sm:mt-20"  data-aos="fade-up" data-aos-duration="1600">
                   <p> 4517 Washington Ave. Manchester,</p>
                   <p> Kentucky 39495 </p>
-                  <p> support@themeix.com </p>
-                  <p> +123 456 7891 </p>
+                 <a class="block hover:text-goldenrod-800 duration-500" href="mailto:support@themeix.com">support@themeix.com</a>
+<a class="hover:text-goldenrod-800 duration-500" href="tel:+123 456 7891"> +123 456 7891</a>
                </div>
             </div>
             <div class="copy-right-box mt-[60px]"  data-aos="fade-up" data-aos-duration="2000">
                <div class="grid md:grid-cols-2 flex-col-1 gap-8">
                   <div class="copy-right-left order-last md:order-first">
-                     <p>© 2023  All right reserved by <a  class="text-white font-bold hover:text-goldenrod-800 duration-500" href="http://themeix.com/" rel="nofollow"> Themeix </a> </p>
+                     <p>© 2023  All right reserved by <a  class="text-white font-light hover:text-goldenrod-800 duration-500" href="http://themeix.com/" rel="nofollow"> Themeix </a> </p>
                   </div>
                   <div class="link-item">
                      <ul class="flex md:justify-end sm:gap-6 gap-3">

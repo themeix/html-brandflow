@@ -17,9 +17,7 @@
    <body class="font-body_font leading-1.6 bg-dark-600 text-gray-600">
       <!--  ====================== Header Area Start =============================  -->
       <header class="header-area lg:py-0 py-8">
-         <div class="shpae-images absolute top-0 left-0">
-            <img src="assets/images/shpae-1.png" alt="shpae">
-         </div>
+         <img class="shpae-images absolute h-full top-0 left-0 w-full" src="assets/images/shpae-1.png" alt="shpae">
          <div class="container relative z-999">
             <div class="header-nav">
                <div class="lg:grid lg:grid-cols-12 flex lg:items-center relative">
@@ -85,7 +83,47 @@
                            </li>
                            <li class="relative"><a class="lg:py-10   block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="blog.html">Blog</a></li>
                            <li><a class="lg:py-10  block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="contact.html">Contact</a></li>
+
+                           <li class="header-social-link mt-4 lg:hidden">
+                              <ul class="flex gap-6 mt-4">
+                                 <li>
+                                    <a class="facebook group" href="https://www.facebook.com/themeix/">
+                                       <svg width="24" height="24" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path class="group-hover:fill-goldenrod-800 duration-500" d="M9.46248 0.753752L6.98298 0.750751C4.57847 0.750751 3.02523 2.34375 3.02523 4.812V6.68325H0.537476V10.0695H3.02523L3.02223 17.2508H6.50298L6.50597 10.0695H9.36047L9.35823 6.684H6.50597V5.09625C6.50597 4.33275 6.68673 3.9465 7.68048 3.9465L9.45498 3.94575L9.46248 0.753752Z" fill="#A3A3A3"/>
+                                       </svg>
+                                    </a>
+                                 </li>
+                                 <li>
+                                   <a class="twitter group" href="https://twitter.com/">
+                                      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" class="r-k200y r-18jsvk2 r-4qtqp9 r-yyyyoo r-5sfk15 r-dnmrzs r-kzbkwu r-bnwqim r-1plcrui r-lrvibr">
+                                         <g>
+                                            <path class="group-hover:fill-goldenrod-800 duration-500" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"  fill="#A3A3A3"></path>
+                                         </g>
+                                      </svg>
+                                   </a>
+                                </li>
+                                 <li>
+                                    <a class="linkedin group" href="https://linkedin.com/">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <g clip-path="url(#clip0_172_327)">
+                                             <path class="group-hover:fill-goldenrod-800 duration-500" d="M3.00001 21.6H6.60001V8.28H3.00001V21.6ZM4.80001 2.4C3.60001 2.4 2.64001 3.36 2.64001 4.56C2.64001 5.76 3.60001 6.72 4.80001 6.72C6.00001 6.72 6.96001 5.76 6.96001 4.56C6.96001 3.36 6.00001 2.4 4.80001 2.4ZM12.72 10.32V8.28H9.12001V21.6H12.72V14.76C12.72 10.92 17.64 10.68 17.64 14.76V21.6H21.24V13.44C21.24 6.96 14.4 7.2 12.72 10.32Z" fill="#A3A3A3"/>
+                                          </g>
+                                          <defs>
+                                             <clipPath id="clip0_172_327">
+                                                <rect width="24" height="24" fill="white"/>
+                                             </clipPath>
+                                          </defs>
+                                       </svg>
+                                    </a>
+                                 </li>
+                                 
+                              </ul>
+                           </li>
+
                         </ul>
+
+                       
+                        
                      </nav>
                   </div>
                   <div class="col-span-2  ">
@@ -218,7 +256,7 @@
             <div class="section-title">
                <div class="grid md:grid-cols-2 gap-10">
                   <div class="left-box">
-                     <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>  About Us</p>
+                     <p class="text-lg font-light text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>  About Us</p>
                      <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6" data-aos="fade-up" data-aos-duration="1200">Who we are</h2>
                      <div class="button-lg inline-block mt-[60px]" data-aos="fade-up" data-aos-duration="1500">
                         <a class="flex group relative items-center sm:gap-11 hover:gap-4 group hover:px-8 duration-500 px-2 sm:py-6 py-4 rounded-full border-gray-600 border" href="portfolio_v1.html">
@@ -344,7 +382,7 @@
       <section class="work-area md:pt-32 pt-20">
          <div class="container">
             <div class="section-title max-w-[690px] m-auto border-b pb-[60px] mb-[60px]">
-               <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>Why Us</p>
+               <p class="text-lg font-light text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>Why Us</p>
                <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6 uppercase" data-aos="fade-up" data-aos-duration="1200">How we do it</h2>
                <p class="mt-6" data-aos="fade-up" data-aos-duration="1400">Shown one to been and because would train were their advised the with the tell day classes to up room, and big with in arrives of been to company him the working able rationale</p>
             </div>
@@ -401,7 +439,7 @@
       <section class="team-area md:pt-32 pt-20">
          <div class="container">
             <div class="section-title max-w-[690px]  border-b pb-[60px] mb-[60px]">
-               <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>Our team</p>
+               <p class="text-lg font-light text-white" data-aos="fade-up" data-aos-duration="1000"><span class="text-goldenrod-800"> // </span>Our team</p>
                <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6 uppercase" data-aos="fade-up" data-aos-duration="1200"> Meet the TEAM</h2>
                <p class="mt-6" data-aos="fade-up" data-aos-duration="1400"> The shared of right the from however will devoting be to butter the him insidious their the no if fully monstrous hiding boss calculus. </p>
             </div>
@@ -412,7 +450,7 @@
                   </div>
                   <div class="team-member-info mt-6 flex justify-between relative">
                      <div class="left-box">
-                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-bold uppercase" href="author.html">Jane Cooper</a></h3>
+                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-light uppercase" href="author.html">Jane Cooper</a></h3>
                         <div class="team-title">
                            <p class="mt-1">President of Sales</p>
                         </div>
@@ -459,7 +497,7 @@
                   </div>
                   <div class="team-member-info mt-6 flex justify-between relative">
                      <div class="left-box">
-                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-bold uppercase" href="author.html">Esther Howard</a></h3>
+                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-light uppercase" href="author.html">Esther Howard</a></h3>
                         <div class="team-title">
                            <p class="mt-1">Web Designer</p>
                         </div>
@@ -506,7 +544,7 @@
                   </div>
                   <div class="team-member-info mt-6 flex justify-between relative">
                      <div class="left-box">
-                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-bold uppercase" href="author.html">Jacob Jones</a></h3>
+                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-light uppercase" href="author.html">Jacob Jones</a></h3>
                         <div class="team-title">
                            <p class="mt-1">Marketing Coordinator</p>
                         </div>
@@ -553,7 +591,7 @@
                   </div>
                   <div class="team-member-info mt-6 flex justify-between relative">
                      <div class="left-box">
-                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-bold uppercase" href="author.html">Albert Flores</a></h3>
+                        <h3><a class="text-white hover:text-goldenrod-800 duration-500 text-xl font-light uppercase" href="author.html">Albert Flores</a></h3>
                         <div class="team-title">
                            <p class="mt-1">Nursing Assistant</p>
                         </div>
@@ -604,7 +642,7 @@
             <div class="all-showcase-box md:columns-2   lg:gap-[60px]">
                <div class="main-showcase-item  relative lg:mb-[60px] mb-10 " data-aos="fade-up" data-aos-duration="800">
                   <div class="section-title max-w-[690px]  pb-[60px]">
-                     <p class="text-lg font-bold text-white"><span class="text-goldenrod-800"> // </span>Showcase</p>
+                     <p class="text-lg font-light text-white"><span class="text-goldenrod-800"> // </span>Showcase</p>
                      <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6 uppercase">our works</h2>
                   </div>
                   <div class="showcase-item relative group">
@@ -678,7 +716,7 @@
       <section class="testimonial-area py-32 bg-dark-800">
          <div class="container">
             <div class="section-title  m-auto text-center border-b pb-[60px] mb-[60px] -mt-[488px]">
-               <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="800"><span class="text-goldenrod-800"> // </span> Testimonial</p>
+               <p class="text-lg font-light text-white" data-aos="fade-up" data-aos-duration="800"><span class="text-goldenrod-800"> // </span> Testimonial</p>
                <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6 uppercase" data-aos="fade-up" data-aos-duration="1200">What say our clients</h2>
             </div>
             <div class="grid md:grid-cols-2 grid-cols-1 gap-10">
@@ -771,13 +809,13 @@
       </section>
       <!--  ====================== Testimonial Area End =============================  -->
       <!--  ====================== Blog Area Start =============================  -->
-      <section class="blog-area relative pt-32">
-         <div class="ovrlay-bg absolute top-0 left-0  w-full h-full" style="background-image: url(assets/images/shpae-1.png);"></div>
+      <section class="blog-area relative md:pt-32 pt-20">
+         <img class="shpae-images hidden lg:block absolute h-full  top-0 left-0 w-full" src="assets/images/shpae-1.png" alt="shpae">
          <div class="container relative">
             <div class="grid lg:grid-cols-12">
                <div class="col-span-4">
-                  <div class="section-title">
-                     <p class="text-lg font-bold text-white" data-aos="fade-up" data-aos-duration="800"><span class="text-goldenrod-800"> // </span>Insights</p>
+                  <div class="section-title  sticky top-20">
+                     <p class="text-lg font-light text-white" data-aos="fade-up" data-aos-duration="800"><span class="text-goldenrod-800"> // </span>Insights</p>
                      <h2 class="lg:text-[76px] md:text-[57px] text-[40px] font-[300] text-goldenrod-800 mt-6 uppercase" data-aos="fade-up" data-aos-duration="1200">recent news...</h2>
                   </div>
                </div>
@@ -822,7 +860,7 @@
                         <div class="left-item">
                            <div class="top-box flex items-center gap-6">
                               <div class="tag-item">
-                                 <a class="bg-white hover:bg-goldenrod-800 duration-500 px-3 py-2 bg-opacity-[10%] rounded-full text-sm font-medium text-white inline-block" href="tag.html"> Graphic design </a>
+                                 <a class="bg-white hover:bg-goldenrod-800 duration-500 px-3 py-2 bg-opacity-[10%] rounded-full text-sm font-medium text-white inline-block" href="tag.html"> Web Design </a>
                               </div>
                               <div class="date-box flex items-center gap-3">
                                  <p>Jan 22, 2023 </p>
@@ -857,7 +895,7 @@
                         <div class="left-item">
                            <div class="top-box flex items-center gap-6">
                               <div class="tag-item">
-                                 <a class="bg-white hover:bg-goldenrod-800 duration-500 px-3 py-2 bg-opacity-[10%] rounded-full text-sm font-medium text-white inline-block" href="tag.html"> Graphic design </a>
+                                 <a class="bg-white hover:bg-goldenrod-800 duration-500 px-3 py-2 bg-opacity-[10%] rounded-full text-sm font-medium text-white inline-block" href="tag.html"> Technology </a>
                               </div>
                               <div class="date-box flex items-center gap-3">
                                  <p>Jan 22, 2023 </p>
@@ -971,14 +1009,14 @@
                <div class="col-span-3 sm:mt-20"  data-aos="fade-up" data-aos-duration="1600">
                   <p> 4517 Washington Ave. Manchester,</p>
                   <p> Kentucky 39495 </p>
-                  <p> support@themeix.com </p>
-                  <p> +123 456 7891 </p>
+                  <a class="block hover:text-goldenrod-800 duration-500" href="mailto:support@themeix.com">support@themeix.com</a>
+                  <a class="block hover:text-goldenrod-800 duration-500" href="tel:+123 456 7891"> +123 456 7891</a>
                </div>
             </div>
             <div class="copy-right-box mt-[60px]"  data-aos="fade-up" data-aos-duration="2000">
                <div class="grid sm:grid-cols-2 flex-col-1 gap-8">
                   <div class="copy-right-left order-last sm:order-first">
-                     <p>© 2023  All right reserved by <a  class="text-white font-bold hover:text-goldenrod-800 duration-500" href="http://themeix.com/" rel="nofollow"> Themeix </a> </p>
+                     <p>© 2023  All right reserved by <a  class="text-white font-light hover:text-goldenrod-800 duration-500" href="http://themeix.com/" rel="nofollow"> Themeix </a> </p>
                   </div>
                   <div class="link-item">
                      <ul class="flex sm:justify-end sm:gap-6 gap-3">
