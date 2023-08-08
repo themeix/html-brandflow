@@ -637,6 +637,10 @@ video {
   z-index: 999;
 }
 
+.z-\[999\] {
+  z-index: 999;
+}
+
 .order-last {
   order: 9999;
 }
@@ -1171,6 +1175,10 @@ video {
 
 .bg-center {
   background-position: center;
+}
+
+.bg-top {
+  background-position: top;
 }
 
 .object-cover {
