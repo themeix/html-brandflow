@@ -4,7 +4,8 @@ JS Table of Conttent
 =====================
 01. Mobile Menu 
 02. Hero Slider 
-03. AOS Animation
+03. Testimonial Slider 
+04. AOS Animation
 
 */
 
@@ -85,7 +86,11 @@ $(window).on('load', function () {
        
   }
 
-
+   /*
+  ------------------------  
+  03. Testimonial Slider 
+  --------------------------
+  */
   if ($('.testimonial-area').length > 0) {
     $('.testimonial-main-slider').slick({
       autoplay:false,
@@ -126,7 +131,7 @@ $(window).on('load', function () {
 
       /*
   ------------------------  
-  03. AOS Animation
+  04. AOS Animation
   --------------------------
   */
   AOS.init({ 
