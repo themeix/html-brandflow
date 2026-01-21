@@ -9,15 +9,16 @@
       <link rel="shortcut icon" href="assets/images/favicon-32x32.png" type="images/x-icon">
       <link rel="preconnect" href="https://fonts.googleapis.com">
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400;1,9..40,500;1,9..40,600;1,9..40,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
-      <!-- gulp:css -->
-      <link rel="stylesheet" href="./assets/css/app.min.css">
-      <!-- endgulp -->
+      <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400;1,9..40,500;1,9..40,600;1,9..40,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">      <!-- Vendor CSS -->
+      <link rel="stylesheet" href="./assets/vendor/css/slick.css">
+      <link rel="stylesheet" href="./assets/vendor/css/aos.css">
+      <!-- Tailwind CSS -->
+      <link rel="stylesheet" href="./assets/css/styles.css">
    </head>
    <body class="font-body_font leading-1.6 bg-dark-600 text-gray-600">
 
   <!--  ====================== Preloader Area Start =============================  -->
-  <div class="preloader bg-dark-600 h-screen w-full fixed  flex justify-center items-center z-[9999]">
+  <div class="preloader bg-dark-600 h-screen w-full fixed flex justify-center items-center z-[9999]">
    <div class="preloader-lds">
       <div class="loading bg-dark-600">
          <div class="loading__letter text-[88px] text-goldenrod-800">L</div>
@@ -42,68 +43,68 @@
          <div class="container relative z-999">
             <div class="header-nav">
                <div class="lg:grid lg:grid-cols-12 flex lg:items-center relative">
-                  <div class="col-span-2 ">
+                  <div class="col-span-2">
                      <div class="header-logo">
                         <a href="index.html"> <img src="assets/images/header-logo.svg" alt="images"> </a>
                      </div>
                   </div>
                   <div class="col-span-8">
-                     <nav class="header-menu toggle-menu-class  mobile-hover hidden lg:flex">
+                     <nav class="header-menu toggle-menu-class mobile-hover hidden lg:flex">
                         <ul class="dropdown-menu absolute lg:relative bg-dark-600 lg:bg-transparent w-full left-0 right-0 top-[57px] lg:top-0 p-8 lg:p-0 flex flex-col lg:flex-row lg:gap-[60px] gap-3 justify-center">
                            <li class="relative">
                               <a class="lg:py-10 text-sm font-medium flex justify-between tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="index.html">Home
                               </a>
                            </li>
                            <li class="relative dropdown">
-                              <a class="lg:py-10  arrow flex items-center justify-between lg:justify-end text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
+                              <a class="lg:py-10 arrow flex items-center justify-between lg:justify-end text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
                                  Pages
-                                 <span class="hidden lg:block  ml-2">
+                                 <span class="hidden lg:block ml-2">
                                     <svg width="14" height="11" viewBox="0 0 11 7"
                                        fill="none" xmlns="http://www.w3.org/2000/svg">
                                        <path d="M2.25 0.9L5.5 4.15L8.75 0.9L10.05 1.55L5.5 6.1L0.95 1.55L2.25 0.9Z"
                                           fill="#A3A3A3" />
                                     </svg>
                                  </span>
-                                 <span class="leading-6 text-2xl text-center     block lg:hidden toggle">+</span>
+                                 <span class="leading-6 text-2xl text-center block lg:hidden toggle">+</span>
                               </a>
                               <ul
-                                 class=" hidden   lg:block lg:bg-dark-600  lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
+                                 class="hidden lg:block lg:bg-dark-600 lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
                                  <li class="pt-4"><a
-                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    class="text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
                                     href="about.html">About Us </a></li>
                                  <li class="pt-4"><a
-                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    class="text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
                                     href="authors.html">Authors</a></li>
                                  <li class="pt-4"><a
-                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    class="text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
                                     href="tags.html">Tags</a></li>
                               </ul>
                            </li>
                            <li class="relative dropdown">
-                              <a class="lg:py-10  arrow flex items-center justify-between lg:justify-end text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
+                              <a class="lg:py-10 arrow flex items-center justify-between lg:justify-end text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="#">
                                  Portfolio
-                                 <span class="hidden lg:block  ml-2">
+                                 <span class="hidden lg:block ml-2">
                                     <svg width="14" height="11" viewBox="0 0 11 7"
                                        fill="none" xmlns="http://www.w3.org/2000/svg">
                                        <path d="M2.25 0.9L5.5 4.15L8.75 0.9L10.05 1.55L5.5 6.1L0.95 1.55L2.25 0.9Z"
                                           fill="#A3A3A3" />
                                     </svg>
                                  </span>
-                                 <span class="leading-6 text-2xl text-center     block lg:hidden toggle">+</span>
+                                 <span class="leading-6 text-2xl text-center block lg:hidden toggle">+</span>
                               </a>
                               <ul
-                                 class="hidden  lg:block lg:bg-dark-600  lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
+                                 class="hidden lg:block lg:bg-dark-600 lg:absolute top-full lg:shadow lg:w-48 px-5 submenu lg:border-t-2 border-gray-600">
                                  <li class="pt-4"><a
-                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    class="text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
                                     href="portfolio_v1.html"> Portfolio v1 </a></li>
                                  <li class="pt-4"><a
-                                    class=" text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
+                                    class="text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500"
                                     href="portfolio_v2.html">Portfolio v2</a></li>
                                 
                               </ul>
                            </li>
-                           <li class="relative"><a class="lg:py-10   block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="blog.html">Blog</a></li>
-                           <li><a class="lg:py-10  block text-sm font-medium  tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="contact.html">Contact</a></li>
+                           <li class="relative"><a class="lg:py-10 block text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="blog.html">Blog</a></li>
+                           <li><a class="lg:py-10 block text-sm font-medium tracking-[3px] text-gray-600 uppercase hover:text-goldenrod-800 duration-500" href="contact.html">Contact</a></li>
 
                            <li class="header-social-link mt-4 lg:hidden">
                               <ul class="flex gap-6 mt-4">
@@ -147,7 +148,7 @@
                         
                      </nav>
                   </div>
-                  <div class="col-span-2  ">
+                  <div class="col-span-2">
                      <div class="header-social-link hidden lg:block">
                         <ul class="flex gap-6 justify-end">
                            <li>
@@ -192,12 +193,12 @@
       <!--  ====================== Header Area End =============================  -->
       <!--  ====================== Page Hero  Area Start =============================  -->
       <section class="blog-details-area pt-32 relative">
-         <div class="container">
+         <div class="container"> 
             <div class="page-hero-box gh-canvas">
                <div class="top-box">
                   <div class="info-box flex items-center flex-wrap gap-6">
                      <div class="tag-name">
-                        <a class="bg-white bg-opacity-[10%] px-3 py-2 rounded-full duration-500 hover:text-goldenrod-800" href="tag.html">Graphic design</a>
+                        <a class="bg-white/[10%] px-3 py-2 rounded-full duration-500 hover:text-goldenrod-800" href="tag.html">Graphic design</a>
                      </div>
                      <div class="left-box flex items-center gap-3">
                         <div class="date-box">
@@ -218,14 +219,14 @@
                   <h2 class="lg:text-[60px] md:text-[50px] text-[40px] font-light uppercase text-white"> Threw first the we one kind of the volunteers. </h2>
                </div>
                <div class="author-info border-y py-6 my-4 flex flex-col md:flex-row gap-4 lg:gap-0 justify-between">
-                  <div class="author-man flex  items-center gap-6">
+                  <div class="author-man flex items-center gap-6">
                      <div class="author-images">
                         <a href="author.html"> <img class="w-10 h-10 rounded-full gap-6 object-cover" src="assets/images/author-man.webp" alt="images"></a>
                      </div>
                      <p> By, <a class="font-light text-white hover:text-goldenrod-800 duration-500" href="author.html"> Macy Ryan</a></p>
                   </div>
                   <div class="left-box flex flex-col sm:flex-row gap-3 sm:gap-0">
-                     <div class="item-box flex  gap-2 items-center sm:border-r  lg:pr-6 lg:mr-6 pr-3 mr-3 ">
+                     <div class="item-box flex gap-2 items-center sm:border-r lg:pr-6 lg:mr-6 pr-3 mr-3">
                         <span>
                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                               <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="#767676" stroke-width="2"/>
@@ -234,7 +235,7 @@
                         </span>
                         <p>January 22, 2023</p>
                      </div>
-                     <div class="item-box flex  gap-2 items-center sm:border-r lg:pr-6 lg:mr-6 pr-3  mr-3 ">
+                     <div class="item-box flex gap-2 items-center sm:border-r lg:pr-6 lg:mr-6 pr-3 mr-3">
                         <span>
                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                               <path d="M12 21C8.1 21 5 19 5 14C5 9 10 9 10 3C13 5 14.37 7.1 15 11C16.0166 10.2835 16.7296 9.21393 17 8C18 9 19 12 19 14C19 17.14 17.72 21 12 21Z" stroke="#767676" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -242,7 +243,7 @@
                         </span>
                         <p>2.2k Views</p>
                      </div>
-                     <div class="item-box flex  gap-2 items-center sm:border-r lg:pr-6 lg:mr-6 pr-3  mr-3 ">
+                     <div class="item-box flex gap-2 items-center sm:border-r lg:pr-6 lg:mr-6 pr-3 mr-3">
                         <span>
                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                               <path d="M17.155 18.3949C16.2981 18.3949 15.4413 17.8808 14.6873 16.9554C14.653 16.9554 14.653 16.9554 14.6187 16.9554C11.0543 16.9554 8.14103 14.0421 8.14103 10.4777C8.14103 6.91325 11.0543 4 14.6187 4C18.1832 4 21.0964 6.91325 21.0964 10.4777C21.0964 12.2256 20.4109 13.8708 19.1771 15.0703C19.3142 16.1328 19.1428 17.0582 18.663 17.6751C18.286 18.1207 17.7376 18.3949 17.155 18.3949ZM15.0643 15.4816C15.3042 15.4816 15.5098 15.5844 15.6469 15.7901C16.2638 16.6469 16.8122 16.9554 17.155 16.9554C17.3263 16.9554 17.4291 16.8868 17.532 16.784C17.8062 16.4413 17.8747 15.7558 17.7033 15.0018C17.6348 14.7276 17.7376 14.4534 17.9432 14.2821C19.04 13.3224 19.6569 11.9515 19.6569 10.512C19.6569 7.73581 17.3949 5.47376 14.6187 5.47376C11.8426 5.47376 9.58051 7.73581 9.58051 10.512C9.58051 13.2881 11.8426 15.5502 14.6187 15.5502C14.7215 15.5502 14.8586 15.5502 14.9615 15.5502C14.9957 15.4816 15.0643 15.4816 15.0643 15.4816ZM6.29026 20.04C6.11889 20.04 5.91325 20.0057 5.77615 19.9372C4.95359 19.663 4.30239 18.6691 4.50803 17.0582C3.54838 16.0985 3 14.7619 3 13.3909C3 11.1974 4.30239 9.27812 6.32453 8.48983C6.70154 8.35274 7.11282 8.5241 7.24991 8.90111C7.38701 9.27812 7.21564 9.6894 6.83863 9.8265C5.39915 10.4091 4.43949 11.8144 4.43949 13.3909C4.43949 14.4877 4.91932 15.5502 5.74188 16.2699C5.77615 16.3042 5.81043 16.3385 5.8447 16.3727C5.98179 16.5441 6.05034 16.7497 5.98179 16.9897C5.77615 18.0521 6.08461 18.532 6.25598 18.6005C6.46162 18.6691 6.90718 18.3949 7.28419 17.6066C7.42128 17.3324 7.69547 17.1953 7.96966 17.1953C8.6894 17.2296 9.44342 17.0925 10.0946 16.7155C10.4373 16.5098 10.8829 16.6469 11.0885 16.9897C11.2942 17.3324 11.1571 17.7779 10.8144 17.9836C10.0603 18.3949 9.2035 18.6348 8.34667 18.6348C7.69547 19.663 6.90718 20.04 6.29026 20.04Z" fill="#767676"/>
@@ -255,15 +256,15 @@
             </div>
             <!--  ====================== Header Image Area Start =============================  -->
             <div class="header-images-area relative">
-               <div class="container">
+              
                   <div class="feature-image mt-10 pb-16">
                      <img class="w-full" src="assets/images/blog-feature-image.webp" alt="images">
                   </div>
-               </div>
+             
             </div>
             <!--  ====================== Header Image Area End =============================  -->   
             <div class="entry-content-area">
-               <div class="gh-content gh-canvas typofix">
+               <div class="prose max-w-none prose-p:text-gray-600 prose-headings:text-white prose-strong:text-white prose-a:text-goldenrod-800 prose-blockquote:text-white prose-blockquote:border-goldenrod-800 prose-li:text-gray-600">
                   <p>Pointing palace town to a service, you those and appointed the my a found they dreams, a the does out our your far let out I design it of self-interest.</p>
                   <p>up some someone allowed on phase chosen each tones. Of the unmoved was what manage are influenced cooperator. Attentive from throughout. With the maybe the sign serving handles should assistant waved history as sleeping incurred policeman, the universal that for encourage latest man bit english to in gradually this duties who not be with attention one having the they as sinking I that the trusted semblance harmonics. </p>
                   <blockquote>
@@ -288,29 +289,29 @@
       </section>
       <!--  ====================== Page Hero  Area End =============================  -->
       <!--  ====================== Top Social Link Start =============================  -->
-      <div class="top-social-link pt-20 md:pt-[156px] ">
+      <div class="top-social-link pt-20 md:pt-[156px]">
          <div class="container">
-            <div class="grid lg:grid-cols-2 border-y py-7 gap-10">
+            <div class="grid lg:grid-cols-2 border-y py-7 gap-10 items-center">
                <div class="left-box sm:flex items-center gap-5">
                   <p class="text-xl font-light text-white">Share Now:</p>
                   <div class="social-link mt-6 sm:mt-0">
-                     <ul class="flex  gap-5">
+                     <ul class="flex gap-5">
                         <li>
-                           <a class="border-gray-300 hover:border-goldenrod-800 duration-500 group border rounded-full  w-[44px] h-[44px] flex items-center justify-center" href="#">
+                           <a class="border-gray-300 hover:border-goldenrod-800 duration-500 group border rounded-full w-[44px] h-[44px] flex items-center justify-center" href="#">
                               <svg width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M9.46211 0.753733L6.98261 0.750732C4.57811 0.750732 3.02486 2.34373 3.02486 4.81198V6.68323H0.537109V10.0695H3.02486L3.02186 17.2507H6.50261L6.50561 10.0695H9.36011L9.35786 6.68398H6.50561V5.09623C6.50561 4.33273 6.68636 3.94648 7.68011 3.94648L9.45461 3.94573L9.46211 0.753733Z" fill="#A3A3A3"/>
                               </svg>
                            </a>
                         </li>
                         <li>
-                           <a class="border-gray-300 hover:border-goldenrod-800 duration-500 group border rounded-full  w-[44px] h-[44px] flex items-center justify-center" href="#">
+                           <a class="border-gray-300 hover:border-goldenrod-800 duration-500 group border rounded-full w-[44px] h-[44px] flex items-center justify-center" href="#">
                               <svg  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M2.99965 21.5999H6.59965V8.2799H2.99965V21.5999ZM4.79965 2.3999C3.59965 2.3999 2.63965 3.3599 2.63965 4.5599C2.63965 5.7599 3.59965 6.7199 4.79965 6.7199C5.99965 6.7199 6.95965 5.7599 6.95965 4.5599C6.95965 3.3599 5.99965 2.3999 4.79965 2.3999ZM12.7196 10.3199V8.2799H9.11965V21.5999H12.7196V14.7599C12.7196 10.9199 17.6396 10.6799 17.6396 14.7599V21.5999H21.2397V13.4399C21.2397 6.9599 14.3996 7.1999 12.7196 10.3199Z" fill="#A3A3A3"/>
                               </svg>
                            </a>
                         </li>
                         <li>
-                           <a class="border-gray-300 hover:border-goldenrod-800 duration-500 group border rounded-full  w-[44px] h-[44px] flex items-center justify-center" href="#">
+                           <a class="border-gray-300 hover:border-goldenrod-800 duration-500 group border rounded-full w-[44px] h-[44px] flex items-center justify-center" href="#">
                               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M8.93925 18.7049C7.02825 18.7049 5.2485 18.1447 3.75 17.1809C4.63626 17.2886 5.53505 17.2203 6.39488 16.98C7.25471 16.7397 8.05869 16.3322 8.76075 15.7807C8.05413 15.7677 7.36929 15.5339 6.80233 15.1119C6.23537 14.69 5.81476 14.1011 5.5995 13.4279C5.8065 13.4684 6.01875 13.4894 6.2355 13.4894C6.5445 13.4894 6.8445 13.4474 7.13025 13.3724C6.36423 13.2173 5.67536 12.8022 5.18031 12.1974C4.68526 11.5926 4.41446 10.8353 4.41375 10.0537V10.0094C4.88307 10.2709 5.40827 10.4159 5.94525 10.4324C5.48124 10.1233 5.10092 9.70414 4.83815 9.21238C4.57539 8.72062 4.43835 8.17149 4.43925 7.61393C4.43925 6.99593 4.608 6.41243 4.89825 5.91293C5.74822 6.95871 6.80867 7.81399 8.01072 8.42322C9.21278 9.03245 10.5295 9.38201 11.8755 9.44918C11.7069 8.7234 11.7822 7.96228 12.0898 7.28365C12.3975 6.60502 12.9203 6.04675 13.5773 5.69528C14.2343 5.3438 14.9888 5.21873 15.7241 5.33942C16.4594 5.46012 17.1343 5.81986 17.6445 6.36293C18.4022 6.21294 19.1291 5.9355 19.794 5.54243C19.541 6.32618 19.0127 6.99174 18.3068 7.41593C18.9776 7.33584 19.6328 7.15637 20.2507 6.88343C19.795 7.56232 19.2233 8.15564 18.5618 8.63618C18.5677 8.78093 18.5723 8.92718 18.5723 9.07343C18.5715 13.5449 15.1657 18.7057 8.93925 18.7049Z" fill="#A3A3A3"/>
                               </svg>
@@ -320,7 +321,7 @@
                   </div>
                </div>
                <div class="right-box">
-                  <div class="right-box sm:flex   gap-5">
+                  <div class="right-box sm:flex gap-5">
                      <p class="text-xl font-light text-white"> Popular Tags : </p>
                      <div class="tag-link-box mt-6 sm:mt-0">
                         <ul class="flex gap-5 flex-wrap">
@@ -387,14 +388,14 @@
       </div>
       <!--  ====================== Post Navigation End =============================  -->
       <!--  ====================== Comments Area Start =============================  -->
-      <section class="comments-area  pt-32">
+      <section class="comments-area pt-32">
          <div class="container">
-            <div class="max-w-[872px] m-auto">
+            <div class="m-auto">
                <div class="comments-title">
-                  <h4 class=" text-[30px] font-light uppercase text-white"> 4 Comments </h4>
+                  <h4 class="text-[30px] font-light uppercase text-white"> 4 Comments </h4>
                </div>
                <div class="comment-main-box mt-10 flex flex-col gap-6">
-                  <div class="comment-item md:ml-[70px] bg-gray-400  px-6 py-8 border-gray-300 border rounded-[8px]">
+                  <div class="comment-item md:ml-[70px] bg-gray-400 px-6 py-8 border-gray-300 border rounded-[8px]">
                      <div class="author-top-box flex justify-between">
                         <div class="author-man flex items-center gap-2">
                            <div class="author-images">
@@ -417,7 +418,7 @@
                         Separated both they or a into at be but improve.
                      </p>
                   </div>
-                  <div class="comment-item md:ml-[140px] bg-gray-400  px-6 py-8 border-gray-300 border rounded-[8px]">
+                  <div class="comment-item md:ml-[140px] bg-gray-400 px-6 py-8 border-gray-300 border rounded-[8px]">
                      <div class="author-top-box flex justify-between">
                         <div class="author-man flex items-center gap-2">
                            <div class="author-images">
@@ -459,14 +460,14 @@
                      </div>
                      <p class="mt-6">Proposal. Proceeded to salesmen the implemented aged create subjective you you'd fame, in flatter maybe frequencies on</p>
                   </div>
-                  <div class="comment-item md:ml-[140px] bg-gray-400  px-6 py-8 border-gray-300 border rounded-[8px]">
+                  <div class="comment-item md:ml-[140px] bg-gray-400 px-6 py-8 border-gray-300 border rounded-[8px]">
                      <div class="author-top-box flex justify-between">
                         <div class="author-man flex items-center gap-2">
                            <div class="author-images">
                               <img class="w-[30px] h-[30px] rounded-full object-cover" src="assets/images/comment-images-4.webp" alt="images">
                            </div>
                            <div class="author-name">
-                              <p class=" text-lg text-white font-light">Devon Lane </p>
+                              <p class="text-lg text-white font-light">Devon Lane </p>
                            </div>
                         </div>
                         <a class="flex group hover:text-goldenrod-800 items-center gap-2" href="">
@@ -482,21 +483,21 @@
                   </div>
                </div>
                <div class="comment-box pt-10">
-                  <h4 class=" text-[30px] font-light uppercase text-white"> Leave a Reply </h4>
+                  <h4 class="text-[30px] font-light uppercase text-white"> Leave a Reply </h4>
                   <div class="comment-form pt-10">
                      <form  action="#">
                         <div class="grid grid-cols-2 gap-6">
-                           <input class="border-gray-300 w-full px-4 py-2 bg-transparent border text-white placeholder:text-gray-300 " type="text" placeholder="Name...">
-                           <input class="border-gray-300 w-full px-4 py-2 bg-transparent border text-white placeholder:text-gray-300 " type="email" placeholder="Email">
+                           <input class="border-gray-300 w-full px-4 py-2 bg-transparent border text-white placeholder:text-gray-300" type="text" placeholder="Name...">
+                           <input class="border-gray-300 w-full px-4 py-2 bg-transparent border text-white placeholder:text-gray-300" type="email" placeholder="Email">
                         </div>
                         <div class="flex-col mt-6">
-                           <input class="border-gray-300 w-full px-4 py-2 bg-transparent border text-white placeholder:text-gray-300 " id="3" type="text" placeholder="Name...">
+                           <input class="border-gray-300 w-full px-4 py-2 bg-transparent border text-white placeholder:text-gray-300" id="3" type="text" placeholder="Name...">
                         </div>
                         <div class="flex-col mt-6">
-                           <textarea class="w-full border-gray-300  px-4 py-2 bg-transparent border text-white placeholder:text-gray-300" name="textarea"  cols="30" rows="10" placeholder="Comment"></textarea>
+                           <textarea class="w-full border-gray-300 px-4 py-2 bg-transparent border text-white placeholder:text-gray-300" name="textarea"  cols="30" rows="10" placeholder="Comment"></textarea>
                         </div>
                         <div class="button-box mt-6">
-                           <button class="inline-block hover:before:w-full hover:before:h-full  hover:before:rounded-[0px] hover:before:duration-300 duration-300 overflow-hidden relative bg-goldenrod-800 py-5 px-[54px] text-lg font-bold text-dark-600 before:absolute hover:before:bottom-0 before:-bottom-3 before:ml-auto before:mr-auto before:left-0 before:right-0 before:w-8 before:h-8  before:bg-white before:rounded-full "> <span class="relative">Add Comment </span></button>
+                           <button class="inline-block hover:before:w-full hover:before:h-full hover:before:rounded-[0px] hover:before:duration-300 duration-300 overflow-hidden relative bg-goldenrod-800 py-5 px-[54px] text-lg font-bold text-dark-600 before:absolute hover:before:bottom-0 before:-bottom-3 before:ml-auto before:mr-auto before:left-0 before:right-0 before:w-8 before:h-8 before:bg-white before:rounded-full"> <span class="relative">Add Comment </span></button>
                         </div>
                      </form>
                   </div>
@@ -517,28 +518,28 @@
                   <div class="social-link mt-6"  data-aos="fade-up" data-aos-duration="1200">
                      <ul class="flex gap-5">
                         <li>
-                           <a class=" facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
+                           <a class="facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
                               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M16.4625 3.75398L13.983 3.75098C11.5785 3.75098 10.0252 5.34398 10.0252 7.81223V9.68348H7.53748V13.0697H10.0252L10.0222 20.251H13.503L13.506 13.0697H16.3605L16.3582 9.68423H13.506V8.09648C13.506 7.33298 13.6867 6.94673 14.6805 6.94673L16.455 6.94598L16.4625 3.75398Z" fill="#FFFFFF"/>
                               </svg>
                            </a>
                         </li>
                         <li>
-                           <a class=" facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
+                           <a class="facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
                               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M3.00001 21.6004H6.60001V8.28039H3.00001V21.6004ZM4.80001 2.40039C3.60001 2.40039 2.64001 3.36039 2.64001 4.56039C2.64001 5.76039 3.60001 6.72039 4.80001 6.72039C6.00001 6.72039 6.96001 5.76039 6.96001 4.56039C6.96001 3.36039 6.00001 2.40039 4.80001 2.40039ZM12.72 10.3204V8.28039H9.12001V21.6004H12.72V14.7604C12.72 10.9204 17.64 10.6804 17.64 14.7604V21.6004H21.24V13.4404C21.24 6.96039 14.4 7.20039 12.72 10.3204Z" fill="white"/>
                               </svg>
                            </a>
                         </li>
                         <li>
-                           <a class=" facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
+                           <a class="facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
                               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M12.219 3.75C7.90199 3.75 5.60999 6.6495 5.60999 9.80775C5.60999 11.274 6.38924 13.1018 7.64024 13.6838C7.82999 13.7723 7.93049 13.7318 7.97249 13.5487C8.00774 13.41 8.17724 12.732 8.25224 12.4155C8.26647 12.3652 8.26739 12.3121 8.2549 12.2613C8.24241 12.2106 8.21694 12.1639 8.18099 12.126C7.76849 11.6257 7.43999 10.704 7.43999 9.84525C7.43999 7.63875 9.11099 5.505 11.9557 5.505C14.4157 5.505 16.134 7.1775 16.134 9.5745C16.134 12.282 14.769 14.1555 12.9907 14.1555C12.009 14.1555 11.2725 13.3448 11.5072 12.3458C11.7907 11.1578 12.3367 9.87225 12.3367 9.01725C12.3367 8.24775 11.9227 7.605 11.073 7.605C10.0672 7.605 9.26174 8.64375 9.26174 10.0357C9.26174 10.9222 9.56174 11.5192 9.56174 11.5192C9.56174 11.5192 8.56949 15.714 8.38949 16.4948C8.07974 17.8185 8.42774 19.9635 8.45999 20.1517C8.47574 20.2522 8.58898 20.2867 8.64898 20.2013C8.74573 20.07 9.94274 18.2775 10.2795 16.9823L10.9005 14.604C11.2297 15.2257 12.1807 15.7523 13.1962 15.7523C16.212 15.7523 18.3885 12.975 18.3885 9.528C18.39 6.22575 15.69 3.75 12.219 3.75Z" fill="white"/>
                               </svg>
                            </a>
                         </li>
                         <li>
-                           <a class=" facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
+                           <a class="facebook group border hover:border-goldenrod-800 duration-500 w-[44px] h-[44px] flex items-center justify-center rounded-full" href="">
                               <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path class="group-hover:fill-goldenrod-800 duration-500" d="M5.93925 13.7052C4.02825 13.7052 2.2485 13.1449 0.75 12.1812C1.63626 12.2888 2.53505 12.2205 3.39488 11.9803C4.25471 11.74 5.05869 11.3324 5.76075 10.7809C5.05413 10.768 4.36929 10.5341 3.80233 10.1122C3.23537 9.69021 2.81476 9.10133 2.5995 8.42817C2.8065 8.46867 3.01875 8.48967 3.2355 8.48967C3.5445 8.48967 3.8445 8.44767 4.13025 8.37267C3.36423 8.21753 2.67536 7.80241 2.18031 7.19761C1.68526 6.59281 1.41446 5.8355 1.41375 5.05392V5.00967C1.88307 5.27113 2.40827 5.41619 2.94525 5.43267C2.48124 5.12352 2.10092 4.70439 1.83815 4.21262C1.57539 3.72086 1.43835 3.17173 1.43925 2.61417C1.43925 1.99617 1.608 1.41267 1.89825 0.913171C2.74822 1.95895 3.80867 2.81423 5.01072 3.42347C6.21278 4.0327 7.52955 4.38225 8.8755 4.44942C8.70686 3.72365 8.7822 2.96252 9.08985 2.2839C9.3975 1.60527 9.9203 1.047 10.5773 0.69552C11.2343 0.344043 11.9888 0.218971 12.7241 0.339669C13.4594 0.460366 14.1343 0.820101 14.6445 1.36317C15.4022 1.21318 16.1291 0.935748 16.794 0.542671C16.541 1.32642 16.0127 1.99198 15.3068 2.41617C15.9776 2.33608 16.6328 2.15662 17.2507 1.88367C16.795 2.56257 16.2233 3.15588 15.5618 3.63642C15.5677 3.78117 15.5723 3.92742 15.5723 4.07367C15.5715 8.54517 12.1657 13.7059 5.93925 13.7052Z" fill="white"/>
                               </svg>
@@ -547,7 +548,7 @@
                      </ul>
                   </div>
                </div>
-               <div class="col-span-3 sm:mt-20  flex flex-col gap-2"  data-aos="fade-up" data-aos-duration="1600">
+               <div class="col-span-3 sm:mt-20 flex flex-col gap-2"  data-aos="fade-up" data-aos-duration="1600">
                   <p> 4517 Washington Ave. Manchester,</p>
                   <p> Kentucky 39495 </p>
                  <a class="block hover:text-goldenrod-800 duration-500" href="mailto:support@themeix.com">support@themeix.com</a>
@@ -562,16 +563,19 @@
                   <div class="link-item">
                      <ul class="flex sm:justify-end sm:gap-6 gap-3">
                         <li><a class="border-r inline-block pr-6 hover:text-goldenrod-800 duration-500" href="#">Privacy Policy</a></li>
-                        <li><a class=" inline-block hover:text-goldenrod-800 duration-500" href="#">Terms & Condition</a></li>
+                        <li><a class="inline-block hover:text-goldenrod-800 duration-500" href="#">Terms & Condition</a></li>
                      </ul>
                   </div>
                </div>
             </div>
          </div>
       </footer>
-      <!--  ====================== Footer Area End =============================  -->
-      <!-- gulp:js -->
-      <script src="./assets/js/build.min.js"></script>
-      <!-- endgulp -->
+      <!--  ====================== Footer Area End =============================  -->      <!-- Vendor JS -->
+      <script src="./assets/vendor/js/jquery.min.js"></script>
+      <script src="./assets/vendor/js/jquery.easing.min.js"></script>
+      <script src="./assets/vendor/js/slick.min.js"></script>
+      <script src="./assets/vendor/js/aos.js"></script>
+      <!-- App JS -->
+      <script src="./assets/js/app.js"></script>
    </body>
 </html>

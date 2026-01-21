@@ -1,6 +1,5 @@
 module.exports = {
-  mode: 'jit',
-  purge: ['./*.html'],
+  content: ['./*.html'],
   darkMode: "class",
   corePlugins: {
     container: true
@@ -28,10 +27,7 @@ module.exports = {
           },
           '@screen xl': {
             maxWidth: '1380px',
-          },
-          '@screen 2xl': {
-            maxWidth: '1680px',
-          },
+          } 
 
 
         }
